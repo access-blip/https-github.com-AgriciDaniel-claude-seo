@@ -1,0 +1,14 @@
+{
+  "name": "agricidaniel-claude-seo",
+  "owner": {
+    "name": "AgriciDaniel"
+  },
+  "description": "SEO tooling for Claude Code: keyword research, on-page and technical audits, meta tag and schema markup generation, and content briefs.",
+  "plugins": [
+    {
+      "name": "claude-seo",
+      "source": "./plugins/claude-seo",
+      "description": "SEO skills, an audit subagent, and a /seo-audit command for keyword research, on-page and technical SEO audits, meta tags, schema markup, and content briefs."
+    }
+  ]
+}

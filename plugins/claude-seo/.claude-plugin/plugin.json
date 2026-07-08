@@ -1,0 +1,13 @@
+{
+  "name": "claude-seo",
+  "description": "SEO skills, an audit subagent, and a /seo-audit command for keyword research, on-page and technical SEO audits, meta tags, schema markup, and content briefs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "AgriciDaniel"
+  },
+  "homepage": "https://github.com/AgriciDaniel/claude-seo",
+  "repository": "https://github.com/AgriciDaniel/claude-seo",
+  "license": "MIT",
+  "keywords": ["seo", "marketing", "content", "audit", "keyword-research", "schema-markup"],
+  "category": "productivity"
+}
